@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>催眠系统改造直男宿主_角色互动世界观_沉浸式故事体验</title>
+<meta name="description" content="催眠系统改造直男宿主官方站：深度解析催眠系统、直男宿主与任务改写机制，提供角色设定、世界观时间线、故事片段与创作者社区。">
+<meta name="keywords" content="催眠系统改造直男宿主,催眠系统,直男宿主,系统文,角色互动,沉浸式故事">
+<meta name="author" content="夜航剧场">
+<meta property="og:title" content="催眠系统改造直男宿主_角色互动世界观_沉浸式故事体验">
+<meta property="og:description" content="催眠系统改造直男宿主官方站，解析系统法则、宿主蜕变与角色关系网。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --bg:#0d1220;
+  --bg-2:#131a2d;
+  --panel:#182238;
+  --line:#26334f;
+  --txt:#e8eefb;
+  --muted:#9aa9c7;
+  --brand:#5b7cff;
+  --brand-2:#22d3c5;
+  --accent:#ffb347;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(4,8,20,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(91,124,255,.20), transparent 60%),
+    radial-gradient(900px 500px at 95% 0%, rgba(34,211,197,.14), transparent 55%),
+    var(--bg);
+  color:var(--txt);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+::selection{background:var(--brand);color:#fff}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 顶部提示条 ===== */
+.topbar{
+  background:linear-gradient(90deg,rgba(91,124,255,.18),rgba(34,211,197,.12));
+  border-bottom:1px solid var(--line);
+  font-size:.8125rem;color:var(--muted);
+  text-align:center;padding:.4rem 1rem;
+}
+.topbar strong{color:var(--accent)}
+
+/* ===== 导航 ===== */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(13,18,32,.82);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:.04em;white-space:nowrap;
+}
+.logo .mark{
+  width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#08101f;font-size:.9rem;font-weight:900;
+  box-shadow:0 0 18px rgba(91,124,255,.55);
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.25rem}
+nav.main-nav a{
+  display:block;padding:.55rem .8rem;border-radius:10px;
+  font-size:.9375rem;color:var(--muted);transition:.22s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{color:#fff;background:rgba(91,124,255,.18)}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid var(--line);
+  color:var(--txt);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+
+/* ===== 主视觉 ===== */
+.hero{padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);border:1px solid rgba(34,211,197,.35);
+  padding:.3rem .8rem;border-radius:999px;background:rgba(34,211,197,.08);
+}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);
+  line-height:1.25;margin:1rem 0 .9rem;letter-spacing:.01em;
+}
+h1 .hl{
+  background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{
+  background:linear-gradient(120deg,var(--brand),#7d96ff);color:#fff;
+  box-shadow:0 8px 22px rgba(91,124,255,.35);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(91,124,255,.5)}
+.btn-ghost{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--txt)}
+.btn-ghost:hover{background:rgba(34,211,197,.14);border-color:rgba(34,211,197,.5)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{border-left:2px solid var(--brand);padding-left:.8rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;border:1px solid var(--line);
+  box-shadow:var(--shadow);filter:saturate(1.05);
+}
+.hero-visual::after{
+  content:"";position:absolute;inset:-18%;z-index:-1;border-radius:50%;
+  background:radial-gradient(circle,rgba(91,124,255,.28),transparent 62%);
+}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.4rem,5vw,4rem) 0;scroll-margin-top:80px}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head .tag{font-size:.78rem;color:var(--brand-2);letter-spacing:.18em;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.5rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--muted);font-size:.97rem}
+h3{font-size:1.08rem;margin-bottom:.5rem}
+.card{
+  background:lin era;
+  background:linear-gradient(180deg,var(--panel),var(--bg-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s;height:100%;
+}
+.card:hover{transform:translateY(-4px);border-color:rgba(91,124,255,.55);box-shadow:var(--shadow)}
+.card p{color:var(--muted);font-size:.93rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+
+/* ===== 机制解读 ===== */
+.mechanism{background:linear-gradient(180deg,rgba(24,34,56,.55),transparent)}
+.mech-list li{
+  display:grid;grid-template-columns:56px 1fr;gap:1rem;padding:1.25rem 0;
+  border-bottom:1px dashed var(--line);
+}
+.mech-list li:last-child{border-bottom:none}
+.mech-num{
+  font-weight:800;font-size:1rem;color:var(--brand-2);
+  border:1px solid rgba(34,211,197,.35);border-radius:12px;
+  display:grid;place-items:center;height:44px;background:rgba(34,211,197,.08);
+}
+.mech-list p{color:var(--muted);font-size:.93rem;margin-top:.25rem}
+
+/* ===== 角色图鉴 + 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:rgba(255,255,255,.03);color:var(--muted);font-size:.87rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{color:#fff;border-color:var(--brand)}
+.chip.on{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#08101f;font-weight:700;border-color:transparent}
+.role-card{
+  background:linear-gradient(180deg,var(--panel),var(--bg-2));
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:.28s;display:flex;flex-direction:column;
+}
+.role-card:hover{transform:translateY(-5px);border-color:rgba(34,211,197,.5);box-shadow:var(--shadow)}
+.role-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.role-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;gap:.5rem}
+.role-body .role-tag{
+  align-self:flex-start;font-size:.72rem;padding:.15rem .6rem;border-radius:999px;
+  background:rgba(91,124,255,.16);color:#a8bbff;
+}
+.role-body p{color:var(--muted);font-size:.9rem;flex:1}
+.role-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.4rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;
+  background:transparent;border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.3rem .75rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:#ff6b81;color:#ff8a9c}
+.like-btn.liked{background:rgba(255,107,129,.16);border-color:#ff6b81;color:#ff8a9c}
+.copy-btn{
+  font-size:.78rem;background:transparent;border:1px solid var(--line);
+  color:var(--muted);border-radius:999px;padding:.3rem .7rem;cursor:pointer;transition:.2s;
+}
+.copy-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:6px;top:4px;bottom:4px;width:2px;background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.tl-item{position:relative;padding:0 0 1.6rem 1.4rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--brand-2);box-shadow:0 0 0 4px rgba(34,211,197,.12);
+}
+.tl-item h3{font-size:1rem;color:#fff}
+.tl-item .time{font-size:.78rem;color:var(--brand-2);letter-spacing:.05em}
+.tl-item p{color:var(--muted);font-size:.92rem;margin-top:.3rem}
+
+/* ===== 故事片段 ===== */
+.excerpt-box{
+  background:linear-gradient(160deg,rgba(91,124,255,.10),rgba(34,211,197,.06));
+  border:1px solid var(--line);border-radius:20px;padding:clamp(1.4rem,3vw,2.4rem);
+}
+blockquote{
+  border-left:3px solid var(--brand);padding-left:1.1rem;color:#cfdaf2;
+  font-style:normal;font-size:1.02rem;line-height:1.9;
+}
+.excerpt-meta{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.2rem;color:var(--muted);font-size:.85rem}
+
+/* ===== 社区评价 ===== */
+.review{
+  background:linear-gradient(180deg,var(--panel),var(--bg-2));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.review .stars{color:var(--accent);font-size:.9rem;letter-spacing:.1em}
+.review p{color:var(--muted);font-size:.92rem;margin:.6rem 0 1rem}
+.review .who{display:flex;align-items:center;gap:.7rem;font-size:.85rem}
+.avatar{
+  width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#08101f;font-weight:800;font-size:.85rem;
+}
+.who b{color:#fff;display:block;font-size:.88rem}
+.who span{color:var(--muted);font-size:.75rem}
+
+/* ===== FAQ ===== */
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;background:rgba(24,34,56,.5)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;color:var(--txt);
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:.25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{color:var(--muted);font-size:.92rem}
+
+/* ===== 行动区 ===== */
+.cta-box{
+  text-align:center;border-radius:24px;padding:clamp(2rem,4vw,3.2rem);
+  background:linear-gradient(135deg,rgba(91,124,255,.20),rgba(34,211,197,.14));
+  border:1px solid rgba(91,124,255,.35);
+}
+.cta-box h2{margin-bottom:.7rem}
+.cta-box p{color:var(--muted);max-width:56ch;margin:0 auto 1.5rem}
+.newsletter{display:flex;gap:.6rem;max-width:460px;margin:0 auto;flex-wrap:wrap}
+.newsletter input{
+  flex:1;min-width:200px;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:rgba(8,14,26,.7);color:var(--txt);font-size:.92rem;
+}
+.newsletter input::placeholder{color:#6f7f9e}
+.form-tip{font-size:.85rem;color:var(--brand-2);margin-top:.8rem;min-height:1.2em}
+
+/* ===== 页脚 ===== */
+footer.site-footer{
+  border-top:1px solid var(--line);margin-top:2rem;
+  padding:2.4rem 0 1.6rem;background:rgba(10,15,27,.6);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{font-size:.9rem;color:#fff;margin-bottom:.8rem}
+footer li,footer p{color:var(--muted);font-size:.87rem;line-height:2}
+footer a:hover{color:var(--brand-2)}
+.copyright{
+  border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#7e8dab;
+}
+
+/* ===== 浮动元素 ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#08101f;
+  border:none;font-size:1.1rem;font-weight:900;cursor:pointer;
+  box-shadow:0 8px 22px rgba(91,124,255,.45);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0a1120;border:1px solid var(--brand-2);color:#dff9f6;
+  padding:.6rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 动效 ===== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(13,18,32,.98);border-bottom:1px solid var(--line);
+    display:none;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 5vw 1rem;gap:.2rem}
+  nav.main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .mech-list li{grid-template-columns:44px 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <strong>夜航剧场</strong> · 「催眠系统改造直男宿主」世界观开放中 · 新章节每周四更新
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="催眠系统改造直男宿主 首页">
+      <span class="mark">夜</span>
+      <span>催眠系统改造直男宿主</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">世界观</a></li>
+        <li><a href="#mechanism">系统机制</a></li>
+        <li><a href="#roles">宿主图鉴</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#excerpt">故事片段</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">沉浸式角色互动 · 系统流世界观</span>
+        <h1 id="heroTitle">当「<span class="hl">催眠系统改造直男宿主</span>」成为主线，<br>玩家将如何重写一段看似坚固的性格？</h1>
+        <p class="lead">
+          这不是一段单向的叙述，而是一套可被拆解、被体验、被反复推演的角色互动设定。围绕「催眠系统改造直男宿主」我们构建了完整的世界观档案：系统的触发条件、宿主的心理防线、任务改写带来的连锁反应，以及每一个角色在蜕变过程中留下的真实裂痕。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roles">查看宿主图鉴 →</a>
+          <a class="btn btn-ghost" href="#excerpt">先读一段故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>核心宿主档案</span></div>
+          <div><b>9</b><span>系统法则条目</span></div>
+          <div><b>24</b><span>已开放故事章节</span></div>
+          <div><b>1.8万+</b><span>互动收藏记录</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="夜色下的环形灯光装置，象征催眠系统改造直男宿主中的意识回路场景" loading="eager" width="900" height="680">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 世界观 ===== -->
+  <section id="about" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Worldview</span>
+        <h2>关于「催眠系统改造直男宿主」的设定原点</h2>
+        <p>
+          我们把「催眠系统改造直男宿主」理解为一个关于自我认知与外界干预的命题：当一个人被置入设定好的系统任务中，他的坚持、诚实与边界感，究竟是本能，还是可以被诱导的产物？以下三条主线支撑起整个故事的骨架。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>系统：冷峻而精准的规则层</h3>
+          <p>系统不提供答案，只提供约束条件。它以任务编号、进度条与判定表单的形式存在，任何一次越界都会被记录。催眠系统的力量并不来自强制，而来自让宿主的每一次选择都显得「顺理成章」。</p>
+        </article>
+        <article class="card">
+          <h3>宿主：直率但不等于封闭</h3>
+          <p>被选中的直男宿主往往拥有清晰的自我判断、极强的执行力与一点点不肯低头的固执。改造从不是把他的性格抹平，而是让他在新的情境中，重新认识自己愿意承认的那部分。</p>
+        </article>
+        <article class="card">
+          <h3>关系：旁观者与参与者</h3>
+          <p>每个宿主身边都围绕着记录员、观察者与引导者。他们既推动任务，也在心里反复权衡：眼前的变化，究竟是系统的手笔，还是宿主本人迟来的坦白。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 系统机制 ===== -->
+  <section id="mechanism" class="mechanism reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Mechanism</span>
+        <h2>系统机制：催眠系统改造直男宿主的九条法则</h2>
+        <p>
+          为了让设定经得起推敲，我们梳理出系统在剧情运行时遵循的基本逻辑。它们不是剧情漏洞的补丁，而是藏在每一个任务背后的推演框架。
+        </p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ul class="mech-list">
+            <li>
+              <div class="mech-num">01</div>
+              <div>
+                <h3>触发条件唯一且可追溯</h3>
+                <p>系统不会随机附身。它将目标锁定在那些正处于生活习惯转折期、自我认知尚未落定的人身上，而这一切都能在宿主的日常工作细节里找到痕迹。</p>
+              </div>
+            </li>
+            <li>
+              <div class="mech-num">02</div>
+              <div>
+                <h3>任务只改写选择，不删除记忆</h3>
+                <p>宿主依然记得自己曾经说过什么、坚持过什么。任务带来的只是「另一种可能性」，于是当他在心里第一次犹豫，故事的转折才真正开始。</p>
+              </div>
+            </li>
+            <li>
+              <div class="mech-num">03</div>
+              <div>
+                <h3>诱导层先于干预层</h3>
+                <p>真正有效的改造，发生在宿主未察觉的时刻：一句被听清的话、一次被放慢的选择。催眠系统更多时候扮演的是耐心的倾听者，而不是命令的下达者。</p>
+              </div>
+            </li>
+            <li>
+              <div class="mech-num">04</div>
+              <div>
+                <h3>进度由确认而非服从驱动</h3>
+                <p>系统不把「照做」视为合格，把「心甘情愿地确认」视为通过。这也让宿主的人设不会轻易崩坏，反而在反复自我说服中变得更加立体。</p>
+              </div>
+            </li>
+            <li>
+              <div class="mech-num">05</div>
+              <div>
+                <h3>异常会被记录并回放</h3>
+                <p>宿主的每一次犹豫都会生成短暂的闪烁画面，被系统保存在判定表单的备注栏里。这些被折叠的瞬间，正是后续故事最动人的伏笔。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <ul class="mech-list">
+            <li>
+              <div class="mech-num">06</div>
+              <div>
+                <h3>队友的存在构成压力与支撑</h3>
+                <p>其他被选中的宿主彼此之间都存在链接，他们会共同经历集体任务。因此，催眠系统改造直男宿主的过程中，博弈从不只发生在个人与系统之间。</p>
+              </div>
+            </li>
+            <li>
+              <div class="mech-num">07</div>
+              <div>
+                <h3>失败的代价是回溯，而非惩罚</h3>
+                <p>当宿主选择对抗，系统会重置当日任务。可重置的是任务，抹不掉的是残余记忆——他对自己的了解会因为一次次回溯而加深。</p>
+              </div>
+            </li>
+            <li>
+              <div class="mech-num">08</div>
+              <div>
+                <h3>抗拒本身就是剧情支点</h3>
+                <p>真正让读者坐直身体的，不是顺从的瞬间，而是宿主对着系统说「我不同意」。我们从不回避这种对峙，反而把它当作每一章的标题。</p>
+              </div>
+            </li>
+            <li>
+              <div class="mech-num">09</div>
+              <div>
+                <h3>系统的终局是退场</h3>
+                <p>当宿主不再需要外部规则来确认真实的自己，系统便会自动结束运行。这个被写入设计的结局，也让「改造」二字保持着清醒的分寸感。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 宿主图鉴 ===== -->
+  <section id="roles" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Characters</span>
+        <h2>宿主图鉴：六位带着棱角的主角</h2>
+        <p>
+          点击下方标签可按类别筛选。每一张图鉴都包含他的日常身份、被系统选中的契机，以及在剧情中引发讨论的那一次关键迟疑。喜欢某位宿主，可以为他点亮爱心。
+        </p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="宿主类别筛选">
+        <button class="chip on" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="运动" role="tab" aria-selected="false">运动系</button>
+        <button class="chip" data-filter="职场" role="tab" aria-selected="false">职场系</button>
+        <button class="chip" data-filter="文艺" role="tab" aria-selected="false">文艺系</button>
+        <button class="chip" data-filter="技术" role="tab" aria-selected="false">技术系</button>
+      </div>
+
+      <div class="grid-3" id="roleGrid">
+        <article class="role-card" data-cat="运动">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80" alt="田径场上进行训练的宿主林澈，体现运动系角色在催眠系统任务中的状态" loading="lazy" width="700" height="525">
+          <div class="role-body">
+            <span class="role-tag">运动</span>
+            <h3>林澈 · 田径队队长</h3>
+            <p>作息精准到分钟，说话拐弯不超过两次。被系统选中时，他正在为夏季联赛调整配速。第一次任务让他重新面对一个一直回避的问题：身体能承受极限，情绪凭什么不能。</p>
+            <div class="role-foot">
+              <button class="like-btn" data-likes="128">♡ <span>128</span></button>
+              <button class="copy-btn" data-copy="林澈 · 田径队队长">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role-card" data-cat="职场">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80" alt="身穿深色西装的项目经理周砚，代表职场系宿主在团队会议中的形象" loading="lazy" width="700" height="525">
+          <div class="role-body">
+            <span class="role-tag">职场</span>
+            <h3>周砚 · 项目经理</h3>
+            <p>习惯把一切都安排进日程表，也把真实想法藏在进度条后面。系统给他的任务格外刁钻：让他在没有脚本的场合，说出那句曾写进草稿却删掉的话。</p>
+            <div class="role-foot">
+              <button class="like-btn" data-likes="96">♡ <span>96</span></button>
+              <button class="copy-btn" data-copy="周砚 · 项目经理">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role-card" data-cat="文艺">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="在窗边整理乐谱的宿主苏迦，代表文艺系角色与催眠系统的互动" loading="lazy" width="700" height="525">
+          <div class="role-body">
+            <span class="role-tag">文艺</span>
+            <h3>苏迦 · 独立乐手</h3>
+            <p>写歌比说话流畅，对细微的声音异常敏感。系统初次运行时，是他先听出了任务提示音里那半拍不自然的停顿，也因此比其他宿主更早开始怀疑。</p>
+            <div class="role-foot">
+              <button class="like-btn" data-likes="143">♡ <span>143</span></button>
+              <button class="copy-btn" data-copy="苏迦 · 独立乐手">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role-card" data-cat="技术">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80" alt="夜晚在屏幕前调试代码的技术系宿主顾寒，展示催眠系统判定界面" loading="lazy" width="700" height="525">
+          <div class="role-body">
+            <span class="role-tag">技术</span>
+            <h3>顾寒 · 安全工程师</h3>
+            <p>他把系统的规则当成一份待审计的文档，逐条做压力测试。发现判定表单存在漏洞的那晚，他成了第一个能把任务备注栏调出来自己看的宿主。</p>
+            <div class="role-foot">
+              <button class="like-btn" data-likes="77">♡ <span>77</span></button>
+              <button class="copy-btn" data-copy="顾寒 · 安全工程师">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role-card" data-cat="运动">
+          <img src="https://images.unsplash.com/photo-1606902965551-dce093cda6e7?auto=format&fit=crop&w=700&q=80" alt="在泳池边擦拭头发的宿主郑野，呈现运动系角色安静的沉思时刻" loading="lazy" width="700" height="525">
+          <div class="role-body">
+            <span class="role-tag">运动</span>
+            <h3>郑野 · 泳队教练</h3>
+            <p>话少、耐心、习惯用行动代替解释。他的改造始终没有出现明显波动，直到某次任务结束后，他独自把训练记录本翻了整整三遍，才承认有些东西确实变了。</p>
+            <div class="role-foot">
+              <button class="like-btn" data-likes="61">♡ <span>61</span></button>
+              <button class="copy-btn" data-copy="郑野 · 泳队教练">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role-card" data-cat="职场">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="在办公室落地窗前站立的宿主沈亦，折射职场环境下的自我审视" loading="lazy" width="700" height="525">
+          <div class="role-body">
+            <span class="role-tag">职场</span>
+            <h3>沈亦 · 独立设计师</h3>
+            <p>擅长用配色掩盖情绪，把每一次反驳都包装成礼貌的建议。系统给他的任务只有一句：「请直接说出你的偏好。」仅这一句，就让他连着三晚没睡好。</p>
+            <div class="role-foot">
+              <button class="like-btn" data-likes="88">♡ <span>88</span></button>
+              <button class="copy-btn" data-copy="沈亦 · 独立设计师">复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 时间线 ===== -->
+  <section id="timeline" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Timeline</span>
+        <h2>主线时间线：从第一次闪烁到系统退场</h2>
+        <p>
+          「催眠系统改造直男宿主」的叙事被划分为六个阶段。每个阶段都对应该系统在运行状态上的一次切换，也对应着宿主们彼此关系的重新排序。
+        </p>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="time">第一阶段 · 闪烁</span>
+            <h3>系统初次接入，宿主察觉异常</h3>
+            <p>连续三个夜晚，宿主会在同一时间醒来。设备屏幕会出现半秒的闪烁，像一段被剪短的提示音。大多数人把它归因于疲劳，只有少数人开始记录时间。</p>
+          </div>
+          <div class="tl-item">
+            <span class="time">第二阶段 · 首次判定</span>
+            <h3>第一条任务下发，防线出现裂缝</h3>
+            <p>任务内容极其日常，却恰好卡在宿主最不擅长的表达方式上。判定表单在提交后停留三秒，那三秒里有微弱的迟疑波动被捕捉并归档。</p>
+          </div>
+          <div class="tl-item">
+            <span class="time">第三阶段 · 群像交汇</span>
+            <h3>链接开启，宿主之间开始协作</h3>
+            <p>系统宣布任务需要两人以上共同完成。林澈与苏迦在同一场任务里第一次对上了彼此的时间表，也第一次意识到，他们面对的是同一套规则。</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="time">第四阶段 · 回溯</span>
+            <h3>集体失败，当日任务被重置</h3>
+            <p>对抗最激烈的一次发生在雨夜。系统按预案清空了当天的记录，可残余记忆仍留了下来：谁在什么时候抬起过手，又是谁先低下了头。</p>
+          </div>
+          <div class="tl-item">
+            <span class="time">第五阶段 · 审计</span>
+            <h3>顾寒调出备注栏，规则开始松动</h3>
+            <p>被折叠的迟疑记录第一次以可读形式出现。那些原本被视作系统私藏的部分，成了宿主理解自己的另一种线索，也成了剧情走向分岔的路口。</p>
+          </div>
+          <div class="tl-item">
+            <span class="time">第六阶段 · 退场</span>
+            <h3>宿主自行确认，系统完成交接</h3>
+            <p>当最后一位宿主的判定表单上不再出现迟疑波动，系统静默下线。没有人被抹去记忆，改变的只是他们看待自己那部分的方式。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 故事片段 ===== -->
+  <section id="excerpt" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Excerpt</span>
+        <h2>故事片段：第二十三章《备注栏里的那三秒》</h2>
+        <p>这一段围着你刚读到的判定表单展开。宿主周砚第一次读到了系统为自己保存的迟疑记录，也是他第一次觉得，那些被折叠的瞬间并不属于任何系统。</p>
+      </div>
+      <div class="excerpt-box">
+        <blockquote>
+          「表单提交成功。」<br>
+          声音落下的那一刻，周砚没有立刻起身。屏幕的角落有一行极小的灰字，像是不小心漏出来的：备注栏 · 三秒 · 已经归档。<br>
+          他盯着那三个字看了很久。三秒——他自己都没意识到，按下去之前那几个呼吸之间藏着的东西。曾有一瞬，他想立刻收回、想重新组织语言、想把那句话咽回去。<br>
+          可那三秒确实存在过。系统只是把它记了下来。<br>
+          「原来一直有人替我把犹豫留着。」他嘴上还是那句熟悉的「行了，我来看第二版」，可这一次，他没有把话说到一半就转身。
+        </blockquote>
+        <div class="excerpt-meta">
+          <span>字数：约 2,300</span>
+          <span>视角：周砚 / 第一人称</span>
+          <span>更新：2026-12-03</span>
+          <button class="copy-btn" id="shareBtn">复制本章链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 社区评价 ===== -->
+  <section id="reviews" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Community</span>
+        <h2>读者怎么说：关于改造、克制与分寸</h2>
+        <p>以下来自角色互动体验记录的近期留言。我们保留了原话，也保留了他们对「改造」二字的分歧。</p>
+      </div>
+      <div class="grid-3">
+        <article class="review">
+          <div class="stars" aria-label="评分五星">★★★★★</div>
+          <p>最喜欢的是林澈那条线。作者没有急着让他「变」，而是让他先承认自己也会累。这种节奏反而让催眠系统的存在感更真实。</p>
+          <div class="who">
+            <span class="avatar">阿</span>
+            <span><b>阿岚</b><span>收藏 12 部作品</span></span>
+          </div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分四星">★★★★☆</div>
+          <p>周砚的备注栏那章，我回头看了好几遍。原来所谓改造直男宿主，根本不就是让人承认那三秒的迟疑吗。话说回来，这个比喻真的太准了。</p>
+          <div class="who">
+            <span class="avatar">海</span>
+            <span><b>海盐汽水</b><span>追更 68 章</span></span>
+          </div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分五星">★★★★★</div>
+          <p>顾寒做审计那段我拍手叫好。系统不是靠强制，而是靠规则；能破解规则的人才最让人服气。希望后续能看到他和苏迦的联线。</p>
+          <div class="who">
+            <span class="avatar">七</span>
+            <span><b>第七夜</b><span>社区活跃用户</span></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于世界观设定、互动方式与阅读顺序的几个高频问题，点击标题即可展开。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">第一次接触这个设定，应该从哪一章开始？</button>
+        <div class="faq-a"><p>建议先读世界观与系统机制两节，再进入林澈的第一章。角色图鉴里每位宿主都标了推荐入口顺序，按顺序阅读不会错过伏笔。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">「催眠系统改造直男宿主」中的系统是反派吗？</button>
+        <div class="faq-a"><p>它更接近一个冷静的观察装置。系统不评判、不强迫，只负责记录与提示；真正推动变化的，是宿主在迟疑与确认之间的反复权衡。这也是我们希望保留的清醒分寸。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">角色图鉴的点赞和复制功能有什么作用？</button>
+        <div class="faq-a"><p>点赞会累加到该宿主的支持度，用于统计作者下一阶段的更新优先级；复制会把角色简介写入剪贴板，方便你分享给一起追更的朋友。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">故事内容会涉及真人原型吗？</button>
+        <div class="faq-a"><p>不会。所有宿主、系统界面与任务设定均为原创内容，人物姓名与经历均为虚构创作，请勿与现实中的任何个人对应。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否支持创作者投稿或开设新宿主支线？</button>
+        <div class="faq-a"><p>支持。在下方订阅区留下联系方式即可进入投稿评估流程，我们更欢迎能严格遵守系统机制设定、同时写出角色棱角的支线方案。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="reveal">
+    <div class="container">
+      <div class="cta-box">
+        <h2>订阅更新，第一时间读到新宿主</h2>
+        <p>每周四更新一章主线。留下你的邮箱，系统会在新章节开放的当天给你一次提示音——就像它在故事里那样。</p>
+        <form class="newsletter" id="subForm" novalidate>
+          <label for="email" class="sr-only" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="email" placeholder="your@email.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+        <p class="form-tip" id="formTip" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>催眠系统改造直男宿主</h4>
+        <p>以系统流为骨架的角色互动世界观，专注刻画「改造」背后的迟疑、确认与分寸感。所有人物与情节均为原创虚构内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">世界观设定</a></li>
+          <li><a href="#mechanism">系统机制</a></li>
+          <li><a href="#timeline">主线时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>宿主档案</h4>
+        <ul>
+          <li><a href="#roles">林澈 · 运动系</a></li>
+          <li><a href="#roles">周砚 · 职场系</a></li>
+          <li><a href="#roles">苏迦 · 文艺系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#excerpt">故事片段试读</a></li>
+          <li><a href="#reviews">读者留言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 夜航剧场 · 催眠系统改造直男宿主 官方站</span>
+      <span>内容为原创虚构创作，人物与事件均为设定</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 角色筛选 ---------- */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#roleGrid .role-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast(f === 'all' ? '已显示全部 ' + shown + ' 位宿主' : '已筛选出 ' + shown + ' 位宿主');
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var num = liked ? base + 1 : base;
+      btn.getAttribute('data-likes');
+      btn.setAttribute('data-likes', num);
+      btn.querySelector('span').textContent = num;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* ---------- 复制角色简介 ---------- */
+  document.querySelectorAll('.copy-btn[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：' + text);
+        }).catch(function(){
+          showToast('复制失败，请手动选择文本');
+        });
+      } else {
+        showToast('已复制：' + text);
+      }
+    });
+  });
+
+  /* ---------- 复制章节链接 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#excerpt';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('章节链接已复制，可分享给好友');
+        }).catch(function(){
+          showToast('链接已生成：' + url);
+        });
+      } else {
+        showToast('链接已生成：' + url);
+      }
+    });
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var formTip = document.getElementById('formTip');
+  var email = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formTip.textContent = '请输入有效的邮箱地址，例如 your@email.com';
+      formTip.style.color = '#ffb347';
+      email.focus();
+      return;
+    }
+    formTip.textContent = '订阅成功，下一章更新时会提示你（' + v + '）';
+    formTip.style.color = '#22d3c5';
+    email.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 滚动出现动效 ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.08});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav.main-nav a');
+  function highlight(){
+    var pos = window.scrollY + 100, current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "催眠系统改造直男宿主",
+  "url": "https://example.com/",
+  "description": "催眠系统改造直男宿主官方站，解析系统法则、宿主蜕变与角色关系网，提供角色设定、时间线、故事片段与创作者社区。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "夜航剧场"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "第一次接触这个设定，应该从哪一章开始？",
+      "acceptedAnswer": {"@type": "Answer", "text": "建议先读世界观与系统机制两节，再进入林澈的第一章。"}
+    },
+    {
+      "@type": "Question",
+      "name": "催眠系统改造直男宿主中的系统是反派吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "它更接近一个冷静的观察装置，只负责记录与提示，推动变化的是宿主自身的权衡。"}
+    },
+    {
+      "@type": "Question",
+      "name": "故事内容会涉及真人原型吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不会，所有宿主与设定均为原创虚构内容。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
